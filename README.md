@@ -7,11 +7,12 @@ A personal portfolio board featuring Frieren. My Codeforces rating and rank are 
 This website showcases my activities, projects, and achievements from the past 2–3 years, along with a collection of my musical interests and tastes.
 
 Development
-
-pnpm install
-pnpm dev
-pnpm lint
-pnpm build
+```bash
+npm install
+npm dev
+npm lint
+npm build
+```
 
 All website content and data are stored in "src/content/".
 
