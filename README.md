@@ -1,20 +1,18 @@
-# Adel
+Adel
 
-**Live:** https://abdihamitov.github.io
+Live: https://abdihamitov.github.io
 
-Портфолио-борд с Фрирен. Рейтинг и ранг подгружаются с Codeforces, в плеере
-официальные клипы с YouTube.
+A personal portfolio board featuring Frieren. My Codeforces rating and rank are fetched automatically from the Codeforces API, and the music player features official music videos from YouTube.
 
+This website showcases my activities, projects, and achievements from the past 2–3 years, along with a collection of my musical interests and tastes.
 
-## Разработка
+Development
 
-```bash
 pnpm install
 pnpm dev
 pnpm lint
 pnpm build
-```
 
-Все тексты и данные лежат в `src/content/`. Деплой идёт через GitHub Actions при пуше в `main`.
+All website content and data are stored in "src/content/".
 
-This site contains all my activities and achievements from the last 2–3 years. I’ve also included my musical tastes.
+Deployment is automated through GitHub Actions and is triggered whenever changes are pushed to the "main" branch.
